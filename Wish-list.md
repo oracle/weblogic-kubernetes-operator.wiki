@@ -7,7 +7,6 @@ Thanks for coming to see our wish list!  This is where we keep a list of the fea
 ## Wish list 
 
 * Support WebLogic dynamic clusters
-* Support scaling a WebLogic configured cluster up above the number of pre-configured managed servers
 * Reduce the start up time for a WebLogic server in a pod
 * Provide a better way to create domains, based on a YAML file perhaps
 * Provide a way to "move" domains between different environments - non-k8s, k8s, various cloud providers
