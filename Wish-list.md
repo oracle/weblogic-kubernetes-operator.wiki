@@ -17,6 +17,6 @@ Thanks for coming to see our wish list!  This is where we keep a list of the fea
 * Support more network providers, particularly calico 
 * Support HA and DR use cases across AD/region/cloud provider 
 * Better support for more persistent volume providers
-* Perform application upgrades in a ZDT manner
-* Enable operator lifecycle control of WebLogic servers
+* Perform application upgrades in a Zero Downtime Patching (ZDT) manner
+* Enable operator lifecycle control of WebLogic Servers
 
