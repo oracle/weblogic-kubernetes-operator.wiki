@@ -6,18 +6,17 @@ Thanks for coming to see our wish list!  This is where we keep a list of the fea
 
 ## Wish list 
 
-* Support WebLogic dynamic clusters
-* Reduce the start up time for a WebLogic server in a pod
+* Reduce the start up time for a WebLogic Server instance in a pod
 * Provide a better way to create domains, based on a YAML file perhaps
 * Provide a way to "move" domains between different environments - non-k8s, k8s, various cloud providers
 * Support more versions of WebLogic 
 * Provide a way to "move" domains to a different version of WebLogic 
-* Provide better load balancing, in particular something functionally equivalent to the WLS plugin, support for more protocols, support for DNS name or path prefix based routing, etc., and support more load balancers
-* Provide a way to push WebLogic server, domain and node manager logs into ELK 
+* Provide a way to push WebLogic server, domain, and Node Manager logs into the Elastic Stack 
 * Provide Helm charts to install the operator and to create domains
 * Maybe a simple operator status UI
 * Support more network providers, particularly calico 
 * Support HA and DR use cases across AD/region/cloud provider 
 * Better support for more persistent volume providers
-* Maybe support NFS mounted shared storage as an option (alternative to persistent volumes)
+* Perform application upgrades in a ZDT manner
+* Enable operator lifecycle control of WebLogic servers
 
