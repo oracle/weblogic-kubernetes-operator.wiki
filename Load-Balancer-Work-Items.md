@@ -12,14 +12,15 @@
 
 1. unit testing samples and charts (post2.0?)
 
-1. enhance the TLS-enabled Ingress to show SNI scenario (post2.0?)  
+1. enhance the TLS-enabled Ingress samples to show SNI scenario (post2.0?)  
    SNI is the conceptual equivalent to HTTP/1.1 name-based virtual hosting, but for HTTPS.  
    More background: https://en.wikipedia.org/wiki/Server_Name_Indication.  
    Two conditions to meet for SNI:
-   - multiple WLS domains share the same entry point
-   - each WLS domain has its own certificate
+   1. multiple WLS domains share the same entry point
+   1. each WLS domain has its own certificate  
+
    current status:  
-   - Traefik sample meets #1 but not #2
-   - Voyager meets #2 but not #1
+   - Traefik sample meets i but not ii
+   - Voyager meets ii but not i
 
 1. use ConfigMap for apache configuration (post2.0?)
