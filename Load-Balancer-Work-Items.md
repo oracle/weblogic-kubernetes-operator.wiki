@@ -6,7 +6,7 @@
 1. Update LB READMEs (2.0)  
   To update doc based on sample flow http://aseng-wiki.us.oracle.com/asengwiki/display/ASDevWLS/2.0+Samples+Flow.
 
-1. Investigate: how to enforce https and redirect http to https for LBs (2.0)
+1. Investigate: how to enforce https and redirect http to https for LBs (2.0)  
   This is the the best practice.  
   Currently both http and https are enabled by default.  
 
