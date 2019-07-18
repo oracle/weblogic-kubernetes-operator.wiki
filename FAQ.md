@@ -1,3 +1,5 @@
+# THIS IS AN EARLY DRAFT UNDER CONSTRUCTION
+
 # WebLogic Server Certification
 
 **Q:** Which JEE profiles are supported/certified on k8s? only Web Profile or WLS JEE full blown?
