@@ -8,7 +8,7 @@ The Operator uses a common set of Kubernetes APIs to provide support for operati
 
 ## Getting Started
 
-The fastest way to experience the operator is to follow the [Quick Start guide](https://oracle.github.io/weblogic-kubernetes-operator/quickstart/), or you can peruse our [documentation](https://oracle.github.io/weblogic-kubernetes-operator), read our [blogs](https://blogs.oracle.com/weblogicserver/updated-weblogic-kubernetes-support-with-operator-20), or try out the [samples](https://oracle.github.io/weblogic-kubernetes-operator/samples/).
+The fastest way to experience the operator is to follow the [Quick Start guide](https://oracle.github.io/weblogic-kubernetes-operator/quickstart/), or you can peruse our [documentation](https://oracle.github.io/weblogic-kubernetes-operator), read our [blogs](https://blogs.oracle.com/weblogicserver/how-to-weblogic-server-on-kubernetes), or try out the [samples](https://oracle.github.io/weblogic-kubernetes-operator/samples/).
 
 ## References
  
@@ -29,5 +29,4 @@ You can find a pre-built docker image for the WebLogic Kubernetes Operator image
 * [WebLogic Deploy Tooling GitHub Project](https://github.com/oracle/weblogic-deploy-tooling)
 
 * [WebLogic Image Tool GitHub Project](https://github.com/oracle/weblogic-image-tool)
-
 
