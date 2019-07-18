@@ -12,7 +12,7 @@ The fastest way to experience the operator is to follow the [Quick Start guide](
 
 ## References
  
-The operator source code and samples can be found in this GitHub project repository, the operator image is available to be pulled from Docker Hub, and the operator documentation can be found here:
+The operator source code and samples can be found in this GitHub project repository and the operator documentation can be found here:
 
 * [Latest Documentation](https://oracle.github.io/weblogic-kubernetes-operator/).
 * [2.2 Documentation](https://oracle.github.io/weblogic-kubernetes-operator/2.2.0/)
