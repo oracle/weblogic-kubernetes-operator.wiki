@@ -2,7 +2,7 @@
 
 ## What is it?
 
-The WebLogic Server Kubernetes Operator supports running any of your WebLogic Server and Fusion Middleware Infrastructure domains on Kubernetes. This enables you to encapsulate your entire WebLogic installation and layered applications into a set of images and simple resource description files that you can portably run on a cloud neutral infrastructure - any on-premise or public cloud that supports Kubernetes. 
+The WebLogic Server Kubernetes Operator supports running any of your WebLogic Server and Fusion Middleware Infrastructure domains on Kubernetes. This enables you to encapsulate your entire WebLogic installation and layered applications into a set of images and simple resource description files that you can portably run on a cloud neutral infrastructure - any on-premises or public cloud that supports Kubernetes. 
 
 The Operator uses a common set of Kubernetes APIs to provide support for operations such as: provisioning, life cycle management, application versioning, product patching, scaling, and security. The Operator also enables the use of tooling that is native to this infrastructure for monitoring, logging, tracing, security, and CI/CD. 
 
