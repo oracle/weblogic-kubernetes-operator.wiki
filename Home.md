@@ -17,6 +17,7 @@ The operator source code and samples can be found in this [GitHub project reposi
 * [Latest Documentation](https://oracle.github.io/weblogic-kubernetes-operator/)
 * [2.2 Documentation](https://oracle.github.io/weblogic-kubernetes-operator/2.2.0/)
 * [2.1 and Older Documentation](https://github.com/oracle/weblogic-kubernetes-operator/blob/master/site/README.md)
+* [Blogs](https://blogs.oracle.com/weblogicserver/how-to-weblogic-server-on-kubernetes)
 
 You can find a pre-built Docker image for the WebLogic Kubernetes Operator image in [Docker Hub](https://hub.docker.com/r/oracle/weblogic-kubernetes-operator).
 
