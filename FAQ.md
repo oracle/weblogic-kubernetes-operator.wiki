@@ -134,6 +134,6 @@ Starting the pods/containers/servers in a rolling fashion can be invoked manuall
 
 **A:** WebLogic logs are persisted to an external volume.  We are working on a project to integrate WebLogic Server logs with the Elastic Stack.  
 
-With regards to monitoring all the tools that are traditionally used to monitor WebLogic can still be used in Docker and Kubernetes.  In addition as mentioned above we have developed the WebLogic Monitoring Exporter which exports WebLogic metrics in a format that can be read and displayed in dashboards like Prometheus and Grafana.
+With regards to monitoring, all the tools that are traditionally used to monitor WebLogic can still be used in Docker and Kubernetes.  In addition, as mentioned above, we have developed the WebLogic Monitoring Exporter which exports WebLogic metrics in a format that can be read and displayed in dashboards like Prometheus and Grafana.
 
 ***
