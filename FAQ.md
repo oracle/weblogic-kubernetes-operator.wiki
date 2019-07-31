@@ -8,7 +8,7 @@ See https://github.com/oracle/weblogic-kubernetes-operator/wiki
 
 The WebLogic Kubernetes Operator is free and open sourced. 
 
-WebLogic Server itself is not open source. Licensing is required for each running WebLogic Server, just as with any deployment of WebLogic. Licensing is free for a single developer desktop development environment.
+WebLogic Server itself is not open source. Licensing is required for each running WebLogic Server instance, just as with any deployment of WebLogic Server. Licensing is free for a single developer desktop development environment.
 
 # How can I get help?
 
