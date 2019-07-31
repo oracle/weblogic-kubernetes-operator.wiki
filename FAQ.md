@@ -1,4 +1,4 @@
-# THIS IS AN EARLY DRAFT UNDER CONSTRUCTION
+## THIS IS AN EARLY DRAFT UNDER CONSTRUCTION
 
 # What is the WebLogic Kubernetes Operator, how can I get started with it, where is its documentation?
 
