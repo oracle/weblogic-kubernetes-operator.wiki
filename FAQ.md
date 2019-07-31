@@ -1,5 +1,19 @@
 # THIS IS AN EARLY DRAFT UNDER CONSTRUCTION
 
+# What is the WebLogic Kubernetes Operator, how can I get started with it, where is its documentation?
+
+See https://github.com/oracle/weblogic-kubernetes-operator/wiki
+
+# How much does it cost?
+
+The WebLogic Kubernetes Operator is free and open sourced. 
+
+WebLogic Server itself is not open source. Licensing is required for each running WebLogic Server, just as with any deployment of WebLogic. Licensing is free for a single developer desktop development environment.
+
+# How can I get help?
+
+Point to slack channel TBD.
+
 # WebLogic Server Certification
 
 **Q:** Which Java EE profiles are supported/certified on k8s? only Web Profile or WLS Java EE full blown?
