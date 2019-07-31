@@ -138,10 +138,3 @@ With regards to monitoring all the tools that are traditionally used to monitor 
 
 ***
 
-# High Availability Considerations
-
-**Q:** Business Continuity: Multi K8s setup (and Multi DataCenter setup), Hi-availability and Disaster Recovery for Kubernetes’ store
-
-**A:** This is in our roadmap for WebLogic on Kubernetes.
-
-***
