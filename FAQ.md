@@ -82,7 +82,7 @@ For T3 communication outside the Kubernetes cluster, we use NodePort and configu
 **Q:** How to deal with grow and shrink? Cluster and non-cluster mode.
 
 **A:** You can scale and shrink a configured WebLogic cluster (a set of pre-configured Managed Servers) or a dynamic WebLogic cluster (a cluster that uses a templated Managed Server) using different methods. Please see the blog https://blogs.oracle.com/weblogicserver/automatic-scaling-of-weblogic-clusters-on-kubernetes-v2
-* Manually using Kubernetes command-line kubectl
+* Manually using Kubernetes command-line interface, kubectl
 * WLDF rules and policies, when the rule is met the Administration Server sends a REST call to the Operator which calls the Kubernetes API to start a new pod/container/server.
 * We have developed and open sourced the WebLogic Monitoring Exporter which exports WebLogic metrics to Prometheus and Grafana.  In Prometheus you can set rules similar to WLDF and when these rules are met, a REST call is made to the Operator which invokes a Kubernetes API to start a new pod. Please refer to blog https://blogs.oracle.com/weblogicserver/announcing-the-new-weblogic-monitoring-exporter-v2
   
@@ -97,7 +97,7 @@ For T3 communication outside the Kubernetes cluster, we use NodePort and configu
 * Readiness probe – query if the WebLogic Server is ready to receive requests
 * Shutdown Hook – gracefully shutdown the WebLogic Server
 
-These operations can also be done manually using the Kubernetes command-line interface kubectl.
+These operations can also be done manually using the Kubernetes command-line interface, kubectl.
 
 ***
 
