@@ -17,8 +17,8 @@ The fastest way to experience the operator is to follow the [Quick Start guide](
 * [Latest Documentation](https://oracle.github.io/weblogic-kubernetes-operator/)
 * [Documentation for Older Versions](https://github.com/oracle/weblogic-kubernetes-operator#documentation)
 * [Blogs](https://blogs.oracle.com/weblogicserver/how-to-weblogic-server-on-kubernetes)
-* The operator source code and samples can be found in this [GitHub project repository](https://github.com/oracle/weblogic-kubernetes-operator) and the operator documentation can be found here:
-* You can find a pre-built Docker image for the WebLogic Kubernetes Operator image in [Docker Hub](https://hub.docker.com/r/oracle/weblogic-kubernetes-operator).
+* [Operator GitHub project repository](https://github.com/oracle/weblogic-kubernetes-operator): Source code, doc source, tests, and samples.
+* [Docker Hub](https://hub.docker.com/r/oracle/weblogic-kubernetes-operator): Pre-built Docker images for the WebLogic Kubernetes Operator runtime.
 
 ## Related Projects
 
