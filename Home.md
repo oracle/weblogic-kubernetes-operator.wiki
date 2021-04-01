@@ -14,21 +14,18 @@ The fastest way to experience the operator is to follow the [Quick Start guide](
 
 ## References
  
-The operator source code and samples can be found in this [GitHub project repository](https://github.com/oracle/weblogic-kubernetes-operator) and the operator documentation can be found here:
-
 * [Latest Documentation](https://oracle.github.io/weblogic-kubernetes-operator/)
-* [2.2 Documentation](https://oracle.github.io/weblogic-kubernetes-operator/2.2.0/)
-* [2.1 and Older Documentation](https://github.com/oracle/weblogic-kubernetes-operator/blob/master/site/README.md)
+* [Documentation for Older Versions](https://github.com/oracle/weblogic-kubernetes-operator#documentation)
 * [Blogs](https://blogs.oracle.com/weblogicserver/how-to-weblogic-server-on-kubernetes)
-
-You can find a pre-built Docker image for the WebLogic Kubernetes Operator image in [Docker Hub](https://hub.docker.com/r/oracle/weblogic-kubernetes-operator).
+* The operator source code and samples can be found in this [GitHub project repository](https://github.com/oracle/weblogic-kubernetes-operator) and the operator documentation can be found here:
+* You can find a pre-built Docker image for the WebLogic Kubernetes Operator image in [Docker Hub](https://hub.docker.com/r/oracle/weblogic-kubernetes-operator).
 
 ## Related Projects
 
+* [WebLogic Image Tool GitHub Project](https://github.com/oracle/weblogic-image-tool)
 * [WebLogic Monitoring Exporter GitHub Project](https://github.com/oracle/weblogic-monitoring-exporter)
 
 * [WebLogic Logging Exporter GitHub Project](https://github.com/oracle/weblogic-logging-exporter)
 
 * [WebLogic Deploy Tooling GitHub Project](https://github.com/oracle/weblogic-deploy-tooling)
 
-* [WebLogic Image Tool GitHub Project](https://github.com/oracle/weblogic-image-tool)
