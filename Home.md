@@ -23,9 +23,10 @@ The fastest way to experience the operator is to follow the [Quick Start guide](
 ## Related Projects
 
 * [WebLogic Image Tool GitHub Project](https://github.com/oracle/weblogic-image-tool)
+
+* [WebLogic Deploy Tooling GitHub Project](https://github.com/oracle/weblogic-deploy-tooling)
+
 * [WebLogic Monitoring Exporter GitHub Project](https://github.com/oracle/weblogic-monitoring-exporter)
 
 * [WebLogic Logging Exporter GitHub Project](https://github.com/oracle/weblogic-logging-exporter)
-
-* [WebLogic Deploy Tooling GitHub Project](https://github.com/oracle/weblogic-deploy-tooling)
 
